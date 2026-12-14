@@ -1,0 +1,24 @@
+# Simulink & MATLAB build caches / codegen outputs
+slprj/
+*.slxc
+*_grt_rtw/
+*_ert_rtw/
+*.exe
+*.mex*
+*.obj
+*.o
+
+# MATLAB autosaves & temporary data
+*.asv
+*.autosave
+*.mat
+
+# Exported thesis figures (regenerated via export_thesis_figures)
+figures/
+
+# Archived legacy reference models
+legacy/
+
+# Local thesis documents & raw flight logs (excluded from public GitHub repo)
+Thuyết minh/
+FLYDAY_7/
