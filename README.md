@@ -13,7 +13,7 @@ For internal architecture, physics invariants, and developer/AI onboarding, see 
 | **LQG** | Discrete LQR + Feedforward `M_ref` | 12-state Kalman predictor (`100 Hz`) | Fast response; has steady-state offset under load/tail coupling (no integral action) |
 | **LQI (AW)** | Discrete LQI + Back-Calc Anti-Windup (`T_aw = 0.2 s`) | 12-state Kalman predictor (`100 Hz`) | Zero steady-state error, lowest peak power (`161.3 W`), smooth attitude |
 | **Fuzzy PD + LPF** | 49-rule Sugeno Fuzzy PD + Outer XY cascade (model-free) | 1st-order discrete PT1 LPF (`no Kalman`) | Zero model dependency; LPF suppresses 12-channel sensor noise chattering |
-| **MPC** | Offset-Free Constrained Linear MPC (`50 Hz` QP, `Np = 35`, move blocking) | 16-state disturbance-augmented Kalman (`100 Hz`) | Fastest constraint-safe tracking (`|φ|, |θ| <= 20°`), disturbance & windup rejection |
+| **MPC** | Offset-Free Constrained Linear MPC (`50 Hz` QP, `Np = 35`, move blocking) | 16-state disturbance-augmented Kalman (`100 Hz`) | Fastest constraint-safe tracking (roll/pitch within ±20°), disturbance & windup rejection |
 
 ---
 
@@ -64,7 +64,7 @@ For internal architecture, physics invariants, and developer/AI onboarding, see 
 
 ![Task 2 Attitude Angles Comparison](assets/task2_attitude_compare.png)
 
-| Controller | Completion Time *(Ideal / Noisy)* | Energy `E_elec` *(Ideal / Noisy)* | Peak Pitch `|θ|_max` | Peak Power *(Ideal)* |
+| Controller | Completion Time *(Ideal / Noisy)* | Energy `E_elec` *(Ideal / Noisy)* | Max Pitch Angle | Peak Power *(Ideal)* |
 |---|---|---|---|---|
 | **LQG** | **`17.38 s`** / **`17.37 s`** | **`2406.6 J`** / **`2406.9 J`** | `32.67°` *(aggressive tilt)* | `370.5 W` |
 | **LQI (AW)** | `22.00 s` / `22.08 s` | `3001.7 J` / `3015.4 J` | **`10.35°`** *(smoothest)* | **`187.2 W`** |
