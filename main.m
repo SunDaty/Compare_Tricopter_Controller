@@ -24,8 +24,8 @@ FUZZY_USE_LPF   = true;  % low-pass filter for Fuzzy
 %    'mpc'           
 %    'benchmark'     
 %    'thesis_export' 
-RUN_MODE         = 'compare_task';
-SHOW_2D_PLOTS    = true;   % Display 2D plots
+RUN_MODE         = 'compare_pbl6';
+SHOW_2D_PLOTS    = false;   % Display 2D plots
 SHOW_3D          = true;   % Display 3D plots
 ANIM_START_DELAY = 2.0;   
 SHOW_IN_EXPORT   = false;
